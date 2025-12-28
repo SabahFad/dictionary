@@ -79,6 +79,7 @@ function App() {
           {arabic && <p><strong>Arabic Translation of Word:</strong> {arabic}</p>}
         </div>
       )}
+      <h3>**ملاجظة : التطبيق لا يعمل الا عند ادخال كلمة واحدة فقط**</h3>
     </div>
   );
 }
